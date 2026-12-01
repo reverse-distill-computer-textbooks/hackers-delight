@@ -1,0 +1,35 @@
+{
+  "title": "Bit-Level Algorithms — Study Guide",
+  "chapters": [
+    {
+      "id": "chapter-01",
+      "title": "Fixed-width arithmetic",
+      "path": "notes/chapter-01.md"
+    },
+    {
+      "id": "chapter-02",
+      "title": "Masks and bit fields",
+      "path": "notes/chapter-02.md"
+    },
+    {
+      "id": "chapter-03",
+      "title": "Counting and locating bits",
+      "path": "notes/chapter-03.md"
+    },
+    {
+      "id": "chapter-04",
+      "title": "Integer division and rounding",
+      "path": "notes/chapter-04.md"
+    },
+    {
+      "id": "chapter-05",
+      "title": "Multiprecision and verification",
+      "path": "notes/chapter-05.md"
+    },
+    {
+      "id": "edition-history",
+      "title": "Edition history and further study",
+      "path": "notes/edition-history.md"
+    }
+  ]
+}
