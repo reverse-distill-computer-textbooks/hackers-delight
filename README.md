@@ -1,24 +1,19 @@
-# Hacker's Delight, 2nd edition — Henry S. Warren Jr.
+# Hacker’s Delight: independent second-edition study guide
 
-Independent, original study guide for upper-level computer science students. This is a **starter companion**, not a complete chapter-by-chapter replacement for the source book.
+[Open the searchable reader](https://reverse-distill-computer-textbooks.github.io/hackers-delight/). The notes follow the 18 numbered chapters of Henry S. Warren Jr.'s *Hacker’s Delight*, second edition. The examples, exercises and explanations are original; this companion is not an official edition or a reproduction of the book. See the [publisher’s chapter and section list](https://www.pearson.com/en-us/subject-catalog/p/hackers-delight/P200000000672/9780321842688?tab=table-of-contents).
 
-## Read online
+## Study and run the examples
 
-https://reverse-distill-computer-textbooks.github.io/hackers-delight/ (requires GitHub Pages to be enabled).
+Start with [word width](chapters/ch-01.md), then study [bit identities](chapters/ch-02.md) and [arithmetic bounds](chapters/ch-04.md). For validation work, try [constant division](chapters/ch-10.md), [CRC](chapters/ch-14.md), and [SECDED](chapters/ch-15.md). Compare each shortcut with a simpler reference, include boundary inputs, and check the target compiler or hardware before claiming a speedup.
 
-Open Settings → Pages → Deploy from a branch → main / (root) → Save. If Pages is already enabled, no change is required. To run locally: `python3 -m http.server 8000` and visit http://localhost:8000. The reader uses CDN-hosted Markdown rendering, sanitization and syntax highlighting; internet access is needed for these libraries. Search matches words across all chapter text; chapter links are shareable.
+The [Python and Rust labs](labs/README.md) use only their respective standard libraries. From the repo root:
 
-## Study approach
+```sh
+python3 -m unittest discover -s tests -v
+cargo test --locked --manifest-path labs/rust/Cargo.toml
+python3 labs/check_parity.py
+```
 
-Read the concept, why/when and tradeoffs; run the original examples; answer the exam question before reading its solution. Python examples use Python 3.10+; C++ examples are snippets for C++17 or CUDA where indicated, not standalone executables. Examples have not been executed as part of this commit. Check the official reference for the book's chapter sequence and fuller coverage.
+The original five topic modules and edition-history note are preserved under `notes/`, including their original reader bookmarks (`#chapter-01` through `#chapter-05` and `#edition-history`). Their C++ snippets are separate from the new tested lab suite.
 
-- [Fixed-width arithmetic](notes/chapter-01.md)
-- [Masks and bit fields](notes/chapter-02.md)
-- [Counting and locating bits](notes/chapter-03.md)
-- [Integer division and rounding](notes/chapter-04.md)
-- [Multiprecision and verification](notes/chapter-05.md)
-- [Edition history and further study](notes/edition-history.md)
-
-## Reference
-
-[Official book or author page](https://www.pearson.com/en-us/subject-catalog/p/hackers-delight/P200000000672/9780321842688?tab=table-of-contents). The guide uses its own instructional organization, examples and wording. No book text or illustrations are reproduced. Existing repository license retained.
+Run `python3 -m http.server 8000` locally and visit [localhost:8000](http://localhost:8000/). The sidebar and chapter index share [one manifest](chapters.json). The reader uses pinned CDN libraries for rendered Markdown and syntax highlighting; it can fall back to plain text if they are unavailable. The original repository license applies to original companion materials, not the source textbook.

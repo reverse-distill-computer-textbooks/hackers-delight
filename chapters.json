@@ -1,6 +1,142 @@
 {
-  "title": "Bit-Level Algorithms — Study Guide",
-  "chapters": [
+  "parts": [
+    {
+      "title": "Machine words",
+      "sections": [
+        {
+          "chapters": [
+            {
+              "id": "ch-01",
+              "number": 1,
+              "title": "A fixed-width model",
+              "path": "chapters/ch-01.md"
+            },
+            {
+              "id": "ch-02",
+              "number": 2,
+              "title": "Core bit identities",
+              "path": "chapters/ch-02.md"
+            },
+            {
+              "id": "ch-03",
+              "number": 3,
+              "title": "Power-of-two boundaries",
+              "path": "chapters/ch-03.md"
+            },
+            {
+              "id": "ch-04",
+              "number": 4,
+              "title": "Arithmetic bounds",
+              "path": "chapters/ch-04.md"
+            },
+            {
+              "id": "ch-05",
+              "number": 5,
+              "title": "Counting set bits",
+              "path": "chapters/ch-05.md"
+            },
+            {
+              "id": "ch-06",
+              "number": 6,
+              "title": "Finding fields in a word",
+              "path": "chapters/ch-06.md"
+            },
+            {
+              "id": "ch-07",
+              "number": 7,
+              "title": "Rearranging bits and bytes",
+              "path": "chapters/ch-07.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Integer arithmetic",
+      "sections": [
+        {
+          "chapters": [
+            {
+              "id": "ch-08",
+              "number": 8,
+              "title": "Multiplication and full-width products",
+              "path": "chapters/ch-08.md"
+            },
+            {
+              "id": "ch-09",
+              "number": 9,
+              "title": "Integer division",
+              "path": "chapters/ch-09.md"
+            },
+            {
+              "id": "ch-10",
+              "number": 10,
+              "title": "Division by a constant",
+              "path": "chapters/ch-10.md"
+            },
+            {
+              "id": "ch-11",
+              "number": 11,
+              "title": "Elementary integer functions",
+              "path": "chapters/ch-11.md"
+            },
+            {
+              "id": "ch-12",
+              "number": 12,
+              "title": "Unusual number bases",
+              "path": "chapters/ch-12.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Encodings and discrete algorithms",
+      "sections": [
+        {
+          "chapters": [
+            {
+              "id": "ch-13",
+              "number": 13,
+              "title": "Gray code",
+              "path": "chapters/ch-13.md"
+            },
+            {
+              "id": "ch-14",
+              "number": 14,
+              "title": "Cyclic redundancy checks",
+              "path": "chapters/ch-14.md"
+            },
+            {
+              "id": "ch-15",
+              "number": 15,
+              "title": "Error-correcting codes",
+              "path": "chapters/ch-15.md"
+            },
+            {
+              "id": "ch-16",
+              "number": 16,
+              "title": "Hilbert’s curve",
+              "path": "chapters/ch-16.md"
+            },
+            {
+              "id": "ch-17",
+              "number": 17,
+              "title": "Floating-point representation",
+              "path": "chapters/ch-17.md"
+            },
+            {
+              "id": "ch-18",
+              "number": 18,
+              "title": "Prime formulas and practical tests",
+              "path": "chapters/ch-18.md"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "modules": [
     {
       "id": "chapter-01",
       "title": "Fixed-width arithmetic",
